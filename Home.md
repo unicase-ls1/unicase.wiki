@@ -14,6 +14,5 @@ Additional there is content in the wiki that is applicable to all three projects
   * [Links and References](http://code.google.com/p/unicase/wiki/Links_and_References)
   * [FAQ](FAQ)
 
-![http://www.eclipse.org/donate/images/friendslogo200.jpg](http://www.eclipse.org/donate/images/friendslogo200.jpg)
 
-![http://www.eclipsecon.org/summiteurope2010/static/image/friends/100x100_going.gif](http://www.eclipsecon.org/summiteurope2010/static/image/friends/100x100_going.gif)
+
